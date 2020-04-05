@@ -19,12 +19,10 @@ Furthermore, every API requires an _{api_key}_ that has to be provided by the us
 
 Every API has the possibility to pass the API_KEY both via the URL address or via the HEADER of a CURL call as follows:
 
-URL
-curl -X GET --header 'Accept: application/json' 'https://cloud.cfdfeaservice.it/api/v{version}/simulation?api_key={api_key}
-Header
-curl -X GET https://cloud.cfdfeaservice.it/api/v{version}/simulation \
+|URL|curl -X GET --header 'Accept: application/json' 'https://cloud.cfdfeaservice.it/api/v{version}/simulation?api_key={api_key}|
+|Header|curl -X GET https://cloud.cfdfeaservice.it/api/v{version}/simulation \
 -H 'Accept: application/json' \
--H ‘api-key: {api_key}’ 
+-H ‘api-key: {api_key}’|
 
 In general it is recommendable to pass the API_KEY via the file HEADER. Please take this into consideration when using the API.
 
