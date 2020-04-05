@@ -58,7 +58,7 @@ The data returned in JSON format are here described:
   "images": [] |Images [i.e. residuals, cpu, …] |
 }
 
-## Simulation status
+## SIMULATION STATUS
 
 | CODE | NAME | Description |
 |------|------|-------------|
