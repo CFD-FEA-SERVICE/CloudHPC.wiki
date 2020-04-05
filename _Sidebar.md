@@ -6,7 +6,7 @@
 ## SIMULATIONS
 [LIST SIMULATIONS](API-v1---Documentation#simulations-list)
 
-[POST NEW SIMULATION](API-v1---Documentation#post-a-simulation)
+[POST NEW SIMULATION](POST-A-SIMULATION)
 
 ## STORAGE
 [UPLOAD OF FILES](API-v1---Documentation#upload-of-files)
