@@ -15,7 +15,7 @@ becomes:
 
 Furthermore, every API requires an _{api_key}_ that has to be provided by the user. Api_key is available in the user account page as described in the following image:
 
-
+![](images/APIKEY.jpg)
 
 Every API has the possibility to pass the API_KEY both via the URL address or via the HEADER of a CURL call as follows:
 
