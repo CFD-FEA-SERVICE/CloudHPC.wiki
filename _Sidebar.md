@@ -8,7 +8,7 @@
 
 [POST NEW SIMULATION](API-v1---Documentation#post-a-simulation)
 
-## STORAGE MANAGEMENT
+## STORAGE
 [UPLOAD OF FILES](API-v1---Documentation#upload-of-files)
 
 [NAVIGATION](API-v1---Documentation#navigation-in-the-storage)
