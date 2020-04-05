@@ -4,18 +4,18 @@
 [INTRODUCTION](API-v1---Documentation)
 
 ## SIMULATIONS
-[LIST SIMULATIONS](API-v1---Documentation#simulations-list)
+[LIST SIMULATIONS](SIMULATIONS-LIST)
 
 [POST NEW SIMULATION](POST-A-SIMULATION)
 
 ## STORAGE
-[UPLOAD OF FILES](API-v1---Documentation#upload-of-files)
+[UPLOAD OF FILES](UPLOAD-OF-FILES)
 
-[NAVIGATION](API-v1---Documentation#navigation-in-the-storage)
+[NAVIGATION](NAVIGATION-IN-THE-STORAGE)
 
-[DOWNLOAD](API-v1---Documentation#download-of-single-file)
+[DOWNLOAD](DOWNLOAD-OF-SINGLE-FILE)
 
-[DELETE](API-v1---Documentation#delete-files-or-folders)
+[DELETE](DELETE-FILES-OR-FOLDERS)
 
 ## EXAMPLE
 [EXAMPLE](https://github.com/CFD-FEA-SERVICE/CloudHPC/tree/master/exampleAPI)
