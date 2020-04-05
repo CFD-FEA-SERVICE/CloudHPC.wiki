@@ -1,5 +1,4 @@
-# API VERIFICATION AND VERSION
-Current api version is “1”. This number has to be replaced to every call in the API that follows. As example the following API:
+Current API version is “1”. This number has to be replaced to every call in the API that follows. As example the following API:
 
 > curl -X GET https://cloud.cfdfeaservice.it/api/v{version}/simulation \
   -H 'api-key: {api_key}' \
