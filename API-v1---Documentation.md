@@ -58,6 +58,17 @@ The data returned in JSON format are here described:
   "images": [] |Images [i.e. residuals, cpu, …] |
 }
 
+## Simulation status
+
+| CODE | NAME | Description |
+|------|------|-------------|
+|10    | COMPLETED | analysis terminated correctly |
+|60    | ERROR     | analysis terminated with errors |
+|20    | PENDING   | analysis submitted and waiting for the system to start it |
+|30    | RUNNING   | analysis in progress |
+|50    | STOPPED   | analysis terminated because of a “STOP” signal |
+|40    | STOPPING  | analysis terminating due to a “STOP” signal |
+
 ## DATA OF A SINGLE SIMULATION
 It is obviously possible to get info about one single simulation using the ID of the simulation. Obviously return data are similar to the ones defined above.
 
