@@ -1,4 +1,4 @@
 [Release notes](Release-notes)
 
 [API](API-v1---Documentation)
-   [NOTA]
+    [SIMULATIONS](API-v1---Documentation#simulations-list)
