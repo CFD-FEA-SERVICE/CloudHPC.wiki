@@ -23,7 +23,7 @@ The options available are the following:
 
 The response body of every call of this API is the ID of the simulation launched.
 
-## STOPPING A SIMULATION
+# STOPPING A SIMULATION
 
 Currently there are two possible STOP to terminate the execution of a simulation:
 * HARD STOP is available [kills the simulation]. In order to call it:
