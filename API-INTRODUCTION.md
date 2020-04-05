@@ -16,6 +16,8 @@ Furthermore, every API requires an _{api_key}_ that has to be provided by the us
 
 ![](images/APIKEY.jpg)
 
+The cloud HPC system also provide a lincense file - a JSON with username and apikey - which can be used to avoid mistakes by the user when copying and pasting its apikey.
+
 Every API has the possibility to pass the API_KEY both via the URL address or via the HEADER of a CURL call as follows:
 
 |Mode | API call|
