@@ -31,7 +31,7 @@ The data returned in JSON format are here described:
   "images": [] |Images [i.e. residuals, cpu, …] |
 }
 
-## SIMULATION STATUS
+# SIMULATION STATUS
 
 | CODE | NAME | Description |
 |------|------|-------------|
@@ -43,6 +43,7 @@ The data returned in JSON format are here described:
 |40    | STOPPING  | analysis terminating due to a “STOP” signal |
 
 # DATA OF A SINGLE SIMULATION
+
 It is obviously possible to get info about one single simulation using the ID of the simulation. Obviously return data are similar to the ones defined above.
 
 > curl -X GET 'https://cloud.cfdfeaservice.it/api/v{version}/simulation/{id} \
