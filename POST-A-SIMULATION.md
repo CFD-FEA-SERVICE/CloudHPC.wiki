@@ -19,7 +19,10 @@ The options available are the following:
 |----------|---------|
 | CPU      | 1, 2, 4, 8, 16, 32, 64, 96 |
 | RAM      | standard, highcpu, highmem |
-| SCRIPT   | codeAster-13.4  codeAster-13.6      fds6.3.0  fds6.7.0  fds6.7.1        openFoam-of5  openFoam-of6  openFoam-of7         snappyHexMesh-of6  snappyHexMesh-of7 |
+| SCRIPT CodeAster  | codeAster-13.4, codeAster-13.6 |   
+| SCRIPT FDS        | fds6.3.0, fds6.7.0, fds6.7.1, fds6.7.4 |
+| SCRIPT OpenFOAM   | openFoam-of5, openFoam-of6, openFoam-of7 |
+| SCRIPT Snappy     | snappyHexMesh-of6, snappyHexMesh-of7 |
 
 The response body of every call of this API is the ID of the simulation launched.
 
