@@ -3,20 +3,20 @@
 # USER GUIDE
 
 WORKFLOW
-* Upload file + execute analysis + download results
+* Local file creation + Upload file + execute analysis + download results (dalla cartelle dell'upload)
 * Case settings
 
 STORAGE
 * Upload of a file and folder
 * Upload of compress file (zip rar tar.gz)
-* Download results
+* Download results [FDS.tar OPENFOAM-mesh.tar.gz OPENFOAM-solution.tar.gz SATURNE-solution.tar.gz]
 * Delete old file (automatically after 2 months)
 
 SIMULATIONS
 * Execute a simulation
-* Hint for CPU choice
+* Hint for CPU choice - FDS [50.000/100.000 per CPU]
 * Monitor your analysis
-* Soft/hard stop
+* Soft/Hard stop
 
 DASHBOARD
 * Monitor monthly usage
@@ -31,9 +31,11 @@ BILLING
 
 # TUTORIALS
 
-## FDS
+### FDS
 
-## OPEN FOAM
+* Restart con FDS
+
+### OPEN FOAM
 
 # REST API
 [INTRODUCTION](API-INTRODUCTION)
