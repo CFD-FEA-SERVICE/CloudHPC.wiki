@@ -5,7 +5,7 @@
 
 WORKFLOW
 * [Exploring](WorkFlow)
-* Case settings
+* [Case settings] (Case Settings)
 
 STORAGE
 * Upload of a file and folder
