@@ -3,8 +3,8 @@
 # USER GUIDE
 * [Intro](https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki)
 
-WORKFLOW
-* [Exploring](WorkFlow)
+
+[**WORKFLOW**](WorkFlow)
 * [Case Settings](Case-Settings)
 
 [**STORAGE**](STORAGE)
