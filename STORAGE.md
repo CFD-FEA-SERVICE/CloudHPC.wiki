@@ -1,0 +1,1 @@
+The STORAGE is a cloud deposit for your input files and results. Hence, they will be available in the web-app for you to download and modify. Once the input file to run is completed in local, it should be uploaded in the Web-App through your own CFD FEA SERVICE account. 
