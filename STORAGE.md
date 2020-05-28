@@ -6,6 +6,6 @@ In the STORAGE list you can:
 
 * Modify a file
 
-* Download a file and simulation's results
+* Download a file and simulation results
 
 * Delete a file
