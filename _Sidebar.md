@@ -3,7 +3,7 @@
 # USER GUIDE
 
 WORKFLOW
-* Local file creation + Upload file + execute analysis + download results (dalla cartelle dell'upload)
+* [Exploring](WorkFlow)
 * Case settings
 
 STORAGE
