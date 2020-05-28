@@ -3,6 +3,9 @@ The STORAGE is a cloud deposit for your input files and results. Hence, they wil
 In the STORAGE list you can:
 
 * Upload a file
+
 * Modify a file
+
 * Download a file and simulation's results
+
 * Delete a file
