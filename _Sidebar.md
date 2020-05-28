@@ -7,7 +7,7 @@ WORKFLOW
 * [Exploring](WorkFlow)
 * [Case Settings](Case-Settings)
 
-STORAGE
+[**STORAGE**](STORAGE)
 * Upload of a file and folder
 * Upload of compress file (zip rar tar.gz)
 * Download results [FDS.tar OPENFOAM-mesh.tar.gz OPENFOAM-solution.tar.gz SATURNE-solution.tar.gz]
