@@ -5,7 +5,7 @@
 
 WORKFLOW
 * [Exploring](WorkFlow)
-* [Case settings](https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki/Case-Settings)
+* [Case Settings](Case-Settings)
 
 STORAGE
 * Upload of a file and folder
