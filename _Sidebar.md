@@ -18,7 +18,8 @@
 * [Hints for CPU and RAM choice](Hints-for-CPU-and-RAM-choice)
 * [Evaluate Calculation Time](Evaluate-Calculation-Time)
 * [Monitor your analysis](Monitor-your-Analysis)
-* Soft/Hard stop
+* [Soft/Hard stop](Soft-and-Hard-Stop)
+* Restart
 
 DASHBOARD
 * Monitor monthly usage
