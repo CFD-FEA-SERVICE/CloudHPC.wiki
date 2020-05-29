@@ -4,18 +4,18 @@
 * [Intro](https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki)
 
 
-WORKFLOW
+**WORKFLOW**
 * [Exploring](WorkFlow)
 * [Case Settings](Case-Settings)
 
-STORAGE
+**STORAGE**
 * [Storage List](STORAGE)
 * [Upload of a single file](Upload-of-a-single-file)
 * [Upload of a Compressed File](Upload-of-a-Compressed-File)
 * [Download results](Download-Results)
 * [Delete old files](Delete-Old-Files)
 
-SIMULATIONS
+**SIMULATIONS**
 * [Simulation List](Simulations)
 * [Execute a simulation](Execute-a-Simulation)
 * [Hints for CPU and RAM choice](Hints-for-CPU-and-RAM-choice)
@@ -24,10 +24,10 @@ SIMULATIONS
 * [Soft/Hard stop](Soft-and-Hard-Stop)
 * [Restart](Restart)
 
-DASHBOARD
+**DASHBOARD**
 * [Monitor monthly usage](Monitor-Monthly-Usage)
 
-ERRORS
+**ERRORS**
 * [RAM low](RAM-low)
 * [Incorrect compressed file](Incorrect-Compressed-File)
 
