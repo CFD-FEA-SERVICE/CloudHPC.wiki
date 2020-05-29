@@ -25,7 +25,8 @@ When the simulation is started, the file will be extracted, and the web-app auto
 * Upload the compressed file in the STORAGE list, inserting it in a folder directly created in the web-app. In order to create a folder in the Storage, add the name of the wanted folder in the Dirname menu.
 
 ![](images/FIG_06_UPLOAD_compressed_2.png)
- 
-If the compressed files are uploaded correctly for method 1 and 2, the uploaded files should appear in your STRAGE list as shown below.
+
+
+If the compressed files are uploaded correctly for method 1 and 2, the uploaded files should appear in your STORAGE list as shown below.
 
 ![](images/FIG_07compressd2e1.png)
