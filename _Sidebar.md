@@ -11,7 +11,7 @@
 * [Upload of a single file](Upload-of-a-single-file)
 * [Upload of a Compressed File](Upload-of-a-Compressed-File)
 * [Download results](Download-Results)
-* Delete old file (automatically after 2 months)
+* [Delete old file](Delete-Old-File)
 
 SIMULATIONS
 * Execute a simulation
