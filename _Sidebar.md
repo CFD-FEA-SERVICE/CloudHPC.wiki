@@ -13,7 +13,7 @@ STORAGE
 * [Upload of a single file](Upload-of-a-single-file)
 * [Upload of a Compressed File](Upload-of-a-Compressed-File)
 * [Download results](Download-Results)
-* [Delete old file](Delete-old-file)
+* [Delete old files](Delete-Old-Files)
 
 SIMULATIONS
 * [Simulation List](Simulations)
