@@ -4,7 +4,7 @@ In the Simulation menu you can:
 
 * execute the analysis
 
-* moniotr the analysis
+* monitor the analysis
 
 * interrupt the analysis
 
