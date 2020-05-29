@@ -16,6 +16,7 @@
 [**SIMULATIONS**](Simulations)
 * [Execute a simulation](Execute-a-Simulation)
 * [Hints for CPU and RAM choice](Hints-for-CPU-and-RAM-choice)
+* [Evaluate Calculation Time](Evaluate-Calculation-Time)
 * Monitor your analysis
 * Soft/Hard stop
 
