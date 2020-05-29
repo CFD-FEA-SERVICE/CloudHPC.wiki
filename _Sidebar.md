@@ -29,7 +29,7 @@ DASHBOARD
 
 ERRORS
 * [RAM low](RAM-low)
-* Incorrect compressed file
+* [Incorrect compressed file](Incorrect-Compressed-File)
 
 BILLING
 * Account details
