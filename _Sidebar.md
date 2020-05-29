@@ -15,7 +15,7 @@
 
 [**SIMULATIONS**](Simulations)
 * [Execute a simulation](Execute-a-Simulation)
-* Hint for CPU choice - FDS [50.000/100.000 per CPU]
+* [Hints for CPU and RAM choice](Hints-for-CPU-and-RAM-choice)
 * Monitor your analysis
 * Soft/Hard stop
 
