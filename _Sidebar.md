@@ -10,7 +10,7 @@
 [**STORAGE**](STORAGE)
 * [Upload of a single file](Upload-of-a-single-file)
 * [Upload of a Compressed File](Upload-of-a-Compressed-File)
-* [Download results](Download_Results)
+* [Download results](Download_Result)
 * Delete old file (automatically after 2 months)
 
 SIMULATIONS
