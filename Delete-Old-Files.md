@@ -2,6 +2,6 @@ The files in the STORAGE list would be automatically deleted by the system withi
 
 It is recommended to download your files and results when the simulation is completed.
 
-If you want to delete your old files it is possible as shown below.
+The following image shows how to delete old files.
 
 ![](images/FIG_10_delete_storage.png)
