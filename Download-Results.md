@@ -4,8 +4,6 @@ After the simulation is completed, the results are saved in the same folder of y
  
 If the folder is too large in dimensions, it is not allowed to download it all. While to download the results, you should open the folder in the storage and download the single results’ file, which would be the following for each software:
 
-![](images/FIG_09_dwonload_results.png)
-
 * FDS.tar.gz
 
 * OPENFOAM-mesh.tar.gz
@@ -13,3 +11,5 @@ If the folder is too large in dimensions, it is not allowed to download it all. 
 * OPENFOAM-solution.tar.gz
 
 * SATURNE-solution.tar.gz
+
+![](images/FIG_09_dwonload_results.png)
