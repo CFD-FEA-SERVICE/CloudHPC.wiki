@@ -1,4 +1,6 @@
-It’s possible to monitor the results and CPU and RAM usage of your simulation in the view simulation menu [shown before](Hints-for-CPU-and-RAM-choice) (eye icon).
+It’s possible to monitor the results and CPU and RAM usage of your simulation in the view simulation menu.
+
+![](images/FIG_13_VIEW_SIM.png)
 
 The results that are possible to see are the ones that you set in your model in your local computer.
 
