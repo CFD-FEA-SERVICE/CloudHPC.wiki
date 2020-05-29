@@ -10,7 +10,7 @@
 [**STORAGE**](STORAGE)
 * [Upload of a single file](Upload-of-a-single-file)
 * [Upload of a Compressed File](Upload-of-a-Compressed-File)
-* Download results [FDS.tar OPENFOAM-mesh.tar.gz OPENFOAM-solution.tar.gz SATURNE-solution.tar.gz]
+* [Download results](Download_Results)
 * Delete old file (automatically after 2 months)
 
 SIMULATIONS
