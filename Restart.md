@@ -14,14 +14,14 @@ The file to modify is the script .fds. It is necessary to delete this file from 
 
 The original fds file, usually should have a string that specifies a time step, at each the restart file is saved during the analysis.
 
-     &DUMP DT_RESTART=300.0 /
+    &DUMP DT_RESTART=300.0 /
 
 
 * **OpenFOAM**
 
 The file to modify and substitute is the file controlDict located in the System Folder. This is the one collecting the information for restart. In the script the following restart string should be added:
 
-     startTime      latestTime;
+    startTime      latestTime;
 
 This string means that the simulation would restart from the results in the last time folder saved.
 
@@ -30,4 +30,4 @@ This string means that the simulation would restart from the results in the last
 
 The script to modify in local and substitute in the web-app's STORAGE folder is the file .comm. To restart the file you need to add the string:
 
-     POURSUITE()
+    POURSUITE()
