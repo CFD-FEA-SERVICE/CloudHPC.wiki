@@ -10,7 +10,7 @@ The restart string to add in the script is different for each software.
 
 The file to modify is the script .fds. It is necessary to delete this file from the storage folder and re-upload it with the following string added.
 
-   &MISC RESTART=.TRUE. /
+    &MISC RESTART=.TRUE. /
 
 The original fds file, usually should have a string that specifies a time step, at each the restart file is saved during the analysis.
 
