@@ -19,7 +19,7 @@
 * [Evaluate Calculation Time](Evaluate-Calculation-Time)
 * [Monitor your analysis](Monitor-your-Analysis)
 * [Soft/Hard stop](Soft-and-Hard-Stop)
-* Restart
+* [Restart](Restart)
 
 DASHBOARD
 * Monitor monthly usage
