@@ -9,7 +9,7 @@
 
 [**STORAGE**](STORAGE)
 * [Upload of a single file](Upload-of-a-single-file)
-* Upload of compress file (zip rar tar.gz)
+* [Upload of a Compressed File](Upload of a Compressed File)
 * Download results [FDS.tar OPENFOAM-mesh.tar.gz OPENFOAM-solution.tar.gz SATURNE-solution.tar.gz]
 * Delete old file (automatically after 2 months)
 
