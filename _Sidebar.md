@@ -8,7 +8,7 @@
 * [Case Settings](Case-Settings)
 
 [**STORAGE**](STORAGE)
-* Upload of a file and folder
+* [Upload of a single file](Upload-of-a-single-file)
 * Upload of compress file (zip rar tar.gz)
 * Download results [FDS.tar OPENFOAM-mesh.tar.gz OPENFOAM-solution.tar.gz SATURNE-solution.tar.gz]
 * Delete old file (automatically after 2 months)
