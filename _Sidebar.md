@@ -22,7 +22,7 @@
 * [Restart](Restart)
 
 DASHBOARD
-* Monitor monthly usage
+* [Monitor monthly usage](Monitor-Monthly-Usage)
 
 ERRORS
 * RAM low
