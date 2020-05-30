@@ -2,7 +2,7 @@ If the files to upload are more than one and are wanted to be compressed, it is 
 
 There are two different methodologies to upload a compressed file in the web-app:
 
-**1. Upload of a locally compressed folder:**
+## Upload of a locally compressed folder
 
 * Create in your computer a folder in which all the input files are collected.
 
@@ -16,7 +16,7 @@ There are two different methodologies to upload a compressed file in the web-app
  
 When the simulation is started, the file will be extracted, and the web-app automatically creates a folder for the results in the STORAGE.
 
-**2. Upload compressed files inside a folder created in the web-app**
+## Upload compressed files inside a folder created in the web-app
 
 * Compress in local the files by themselves.
 
