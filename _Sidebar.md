@@ -8,7 +8,7 @@
 **STORAGE**
 * [Storage list](STORAGE)
 * [Upload of a single file](Upload-of-a-single-file)
-* [Upload of a sompressed files](Upload-of-a-Compressed-File)
+* [Upload of a compressed files](Upload-of-a-Compressed-File)
 * [Download results](Download-Results)
 * [Delete old files](Delete-Old-Files)
 
