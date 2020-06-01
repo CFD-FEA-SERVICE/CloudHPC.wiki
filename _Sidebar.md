@@ -6,7 +6,7 @@
 * [Case settings](Case-Settings)
 
 **STORAGE**
-* [Storage List](STORAGE)
+* [Storage list](STORAGE)
 * [Upload of a single file](Upload-of-a-single-file)
 * [Upload of a sompressed files](Upload-of-a-Compressed-File)
 * [Download results](Download-Results)
