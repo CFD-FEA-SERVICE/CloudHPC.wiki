@@ -2,8 +2,8 @@
 
 # USER GUIDE
 * [Intro](https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki)
-* [Exploring](WorkFlow)
-* [Case Settings](Case-Settings)
+* [Work-flow](WorkFlow)
+* [Case settings](Case-Settings)
 
 **STORAGE**
 * [Storage List](STORAGE)
