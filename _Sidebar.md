@@ -11,15 +11,15 @@
 **STORAGE**
 * [Storage List](STORAGE)
 * [Upload of a single file](Upload-of-a-single-file)
-* [Upload of a Compressed File](Upload-of-a-Compressed-File)
+* [Upload of a sompressed files](Upload-of-a-Compressed-File)
 * [Download results](Download-Results)
 * [Delete old files](Delete-Old-Files)
 
 **SIMULATIONS**
-* [Simulation List](Simulations)
+* [Simulations list](Simulations)
 * [Execute a simulation](Execute-a-Simulation)
 * [Hints for CPU and RAM choice](Hints-for-CPU-and-RAM-choice)
-* [Evaluate Calculation Time](Evaluate-Calculation-Time)
+* [Evaluate calculation time](Evaluate-Calculation-Time)
 * [Monitor your analysis](Monitor-your-Analysis)
 * [Soft/Hard stop](Soft-and-Hard-Stop)
 * [Restart](Restart)
