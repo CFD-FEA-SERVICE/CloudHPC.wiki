@@ -1,4 +1,4 @@
-It’s possible to monitor the results and CPU and RAM usage of your simulation in the view simulation menu.
+The cloud HPC system, offers you the possibility to monitor your analysis in runtime during the simulation and, at the same time, to check the usage of the hardware resources in terms of CPU and RAM, during the analysis. In order to access the monitor you need to enter the simulation details by clicking the "View" button of the analysis you want to monitor.
 
 ![](images/FIG_13_VIEW_SIM.png)
 
