@@ -1,6 +1,6 @@
 If the files to upload are more than one and are wanted to be compressed, it is necessary to compress them in a certain way.
 
-There are two different methodologies to upload a compressed file in the web-app:
+There are two different methodologies to upload a compressed file in the web-app, which differs on the definition of case folder directory. Make sure you follod one of the two methods.
 
 ## Upload of a locally compressed folder
 
@@ -26,6 +26,7 @@ When the simulation is started, the file will be extracted, and the web-app auto
 
 ![](images/FIG_06_UPLOAD_compressed_2.png)
 
+## Correct storage with compressed files
 
 If the compressed files are uploaded correctly for method 1 and 2, the uploaded files should appear in your STORAGE list as shown below.
 
