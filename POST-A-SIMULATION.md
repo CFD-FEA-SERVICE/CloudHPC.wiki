@@ -5,46 +5,54 @@ In order to launch a simulation you can do as follows:
   -H 'Content-Type: application/json' \
   -H 'Accept: application/json' \
   -d '{
-        "data": {
-                "cpu": "1",
-                "ram": "standard",
+        "data": { 
+                "cpu": "{cpu}",
+                "ram": "{ram}",
                 "folder": "{folder}",
                 "script": "{script}"
-        }
+        } 
 }'
-
-The options available are the following:
-
-| VARIABLE | OPTIONS |
-|----------|---------|
-| CPU      | 1, 2, 4, 8, 16, 32, 64, 96 |
-| RAM      | standard, highcpu, highmem |
-| SCRIPT CodeAster  | codeAster-13.4, codeAster-13.6 |   
-| SCRIPT FDS        | fds6.3.0, fds6.7.0, fds6.7.1, fds6.7.4 |
-| SCRIPT OpenFOAM   | openFoam-of5, openFoam-of6, openFoam-of7 |
-| SCRIPT Snappy     | snappyHexMesh-of6, snappyHexMesh-of7 |
 
 The response body of every call of this API is the ID of the simulation launched.
 
-# STOPPING A SIMULATION
+## Arguments CPU, RAM, SCRIPTs
 
-Currently there are two possible STOP to terminate the execution of a simulation:
-* HARD STOP is available [kills the simulation]. In order to call it:
+In order to retrieve the values of CPU/RAM/SCRIPTs available to execute a simulation, it is possible to use the following API:
+
+> curl -X GET https://cloud.cfdfeaservice.it/api/v{version}/simulation/cpu \
+                         -H "api-key: {api_key}" \
+                   --header 'Accept: application/json'
+
+> curl -X GET https://cloud.cfdfeaservice.it/api/v{version}/simulation/ram \
+                         -H "api-key: {api_key}" \
+                   --header 'Accept: application/json'
+
+> curl -X GET https://cloud.cfdfeaservice.it/api/v{version}/simulation/scripts \
+                         -H "api-key: {api_key}" \
+                   --header 'Accept: application/json'
+
+The latest argument is the FOLDER where we want to execute the simulation. This argument can be obtained from the [NAVIGATION IN THE STORAGE](https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki/NAVIGATION-IN-THE-STORAGE), once we have uploaded at least one folder.
+
+# RUNTIME CONTROLL
+
+At any time it is possible to execute some runtime commands which gives control of the process. The runtime options are:
+
+* HARD STOP: kills the simulation without saving anyting on the storage. In order to call it:
 
 > curl -X PUT https://cloud.cfdfeaservice.it/api/v{version}/simulation/{id}/stop \
--H 'Accept: application/json'
-  -H 'api-key: {api_key}'
+-H 'Accept: application/json' \
+  -H 'api-key: {api_key}' \
   -d '{
         "data": {
                 "signal": "SIGINT"
         }
 }'
 
-* SOFT STOP is available [stop simulation at current iteration and save results]. In order to call it:
+* SOFT STOP: stops simulation at current iteration and save results. In order to call it:
 
 > curl -X PUT https://cloud.cfdfeaservice.it/api/v{version}/simulation/{id}/stop \
--H 'Accept: application/json'
-  -H 'api-key: {api_key}'
+-H 'Accept: application/json' \
+  -H 'api-key: {api_key}' \
   -d '{
         "data": {
                 "signal": "SIGTSTP"
@@ -52,3 +60,14 @@ Currently there are two possible STOP to terminate the execution of a simulation
 }'
 
 Note that SOFT STOP can take several minutes before everything is completed as it involves, among other tasks, stopping the executable, saving the current iterations and uploading everything into the storage.
+
+* SYNC: saves current results on the storage and proceeds the simulation. In order to call it:
+
+> curl -X PUT https://cloud.cfdfeaservice.it/api/v{version}/simulation/{id}/sync \
+-H 'Accept: application/json' \
+  -H 'api-key: {api_key}' \
+  -d '{ 
+        "data": { 
+                "signal": "SIGHUP" 
+        } 
+}'
