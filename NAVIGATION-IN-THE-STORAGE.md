@@ -6,7 +6,7 @@ In order to navigate through the storage you need to use the following method:
 
 _{id}_ is the id of each single directory and its subfolders. If _{id}_ = 0 you will be returned the content of the root folder. Alternatively, it is possible to interrogate a single file/folder using its own name and location as follows.
 
-> curl -X GET https://cloud.cfdfeaservice.it/api/v{version}/storage/{id}/list \
+> curl -X GET https://cloud.cfdfeaservice.it/api/v{version}/storage/view \
 -H 'api-key:{api_key}' \
 --header 'Accept: application/json' \
 { "data": { "path": "{path}" } }
