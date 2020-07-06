@@ -68,6 +68,6 @@ Note that SOFT STOP can take several minutes before everything is completed as i
   -H 'api-key: {api_key}' \
   -d '{ 
         "data": { 
-                "signal": "SIGHUP" 
+                "signal": "SIGQUIT" 
         } 
 }'
