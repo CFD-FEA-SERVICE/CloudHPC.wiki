@@ -1,6 +1,6 @@
 If the files to upload are more than one and are wanted to be compressed, it is necessary to compress them in a certain way.
 
-There are two different methodologies to upload a compressed file in the web-app, which differs on the definition of case folder directory. Make sure you follod one of the two methods.
+There are two different methodologies to upload a compressed file in the web-app, which differs on the definition of case folder directory. Make sure you follow one of the two methods.
 
 ## Upload of a locally compressed folder
 
