@@ -26,6 +26,7 @@
 **ERRORS**
 * [RAM low](RAM-low)
 * [Incorrect compressed file](Incorrect-Compressed-File)
+* [OPENFOAM settings](OpenFOAM-incorrect-settings)
 
 **BILLING**
 * Account details
