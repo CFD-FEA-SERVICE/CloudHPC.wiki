@@ -1,8 +1,8 @@
 Every case should have tailored settings in terms of computational capacity. The CluodHPC System offers you machines with:
 
-* CPU from 1 to 224 cores
+* vCPU from 1 to 224 cores
 
-* RAM available of 1.0 GB RAM / 4GB RAM / 8GB RAM for each CPU
+* RAM available of 1.0 GB RAM / 4GB RAM / 8GB RAM for each vCPU
 
 * 500 Gb Hard Disk in SSD [Standard for all simulations]
 

@@ -1,9 +1,9 @@
-A common problem is related to the sizing of the computational power and memory assigned to your simulation. It is important to monitor the CPU and RAM in the first hours of simulation. This error can be communicated in the output as shown below.
+A common problem is related to the sizing of the computational power and memory assigned to your simulation. It is important to monitor the vCPU and RAM in the first hours of simulation. This error can be communicated in the output as shown below.
 
 ![](images/FIG_22_RAM_TESTO.png)
  
-For instance, a simulation of 8 CPU with 1 Gb of RAM for each CPU is pursued for a very complicated simulation. After already 20 minutes of simulation, it is possible to see by the RAM usage graph that the picked RAM wasn’t enough, since the used line crosses the available memory (picture below).
+For instance, a simulation of 8 vCPU with 1 Gb of RAM for each vCPU is pursued for a very complicated simulation. After already 20 minutes of simulation, it is possible to see by the RAM usage graph that the picked RAM wasn’t enough, since the used line crosses the available memory (picture below).
 
 ![](images/FIG_23_RAM_bad_2.png)
  
-In this case it is easy to understand that the simulation has to be stopped and restarted assigning more RAM. 4 Gb for CPU would be enough.
+In this case it is easy to understand that the simulation has to be stopped and restarted assigning more RAM. 4 Gb for vCPU would be enough.

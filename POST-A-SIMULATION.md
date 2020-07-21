@@ -15,9 +15,9 @@ In order to launch a simulation you can do as follows:
 
 The response body of every call of this API is the ID of the simulation launched.
 
-## Arguments CPU, RAM, SCRIPTs
+## Arguments vCPU, RAM, SCRIPTs
 
-In order to retrieve the values of CPU/RAM/SCRIPTs available to execute a simulation, it is possible to use the following API:
+In order to retrieve the values of vCPU/RAM/SCRIPTs available to execute a simulation, it is possible to use the following API:
 
 > curl -X GET https://cloud.cfdfeaservice.it/api/v{version}/simulation/cpu \
                          -H "api-key: {api_key}" \
