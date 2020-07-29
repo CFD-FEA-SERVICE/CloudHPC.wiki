@@ -33,7 +33,7 @@ In order to retrieve the values of vCPU/RAM/SCRIPTs available to execute a simul
 
 The latest argument is the FOLDER where we want to execute the simulation. This argument can be obtained from the [NAVIGATION IN THE STORAGE](https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki/NAVIGATION-IN-THE-STORAGE), once we have uploaded at least one folder.
 
-# RUNTIME CONTROLL
+# RUNTIME CONTROL
 
 At any time it is possible to execute some runtime commands which gives control of the process. The runtime options are:
 
