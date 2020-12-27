@@ -21,7 +21,7 @@ In order to insert the payment method you need to check the [payment-method page
 
 The service is 100% billed at consumption based on the overall usage of vCPU/Hours. Every month the overall consumption is calculated and billed on the selected payment method. To retrieve the history of consumptions and invoices a summary is available on the [order page](https://cfdfeaservice.it/index.php/my-account/orders/).
 
-![](https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki/images/Orders.jpg =100x)
+![](https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki/images/Orders.jpg)
 
 For more info and details check our [terms of service](https://raw.githubusercontent.com/wiki/CFD-FEA-SERVICE/CloudHPC/attachments/Terms-of-service.pdf).
 
