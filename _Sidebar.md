@@ -29,8 +29,7 @@
 * [OPENFOAM settings](OpenFOAM-incorrect-settings)
 
 **BILLING**
-* Account details
-* Card payment
+* [Account details](Set-up-your-billing-account)
 
 # TUTORIALS
 
