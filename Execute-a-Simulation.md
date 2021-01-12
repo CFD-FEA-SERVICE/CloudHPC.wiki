@@ -2,9 +2,13 @@ In order to run the simulation, start by Add one as shown in the following pictu
 
 ![](images/FIG_11_sim.png)
  
-The following menu will appear, and you can select the amount of vCPU and type of RAM per vCPU to choose. Afterward, you can select the input file’s folder previously uploaded in the storage and the type of script you want to run.
+A new page will appear. This page is divided into two different parts:
+
+* The first part requires you to insert the information about the vCPU, RAM and instance type you want to use
 
 ![](images/FIG_12_CPU_RAM_SETTING.png) 
+
+* The second part requires you to insert the _folder_ where you want to operate and the [software](https://cloudhpc.cloud/#softwareavail) you want to use
 
 ## Hints on vCPU and RAM selection
 
