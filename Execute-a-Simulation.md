@@ -4,7 +4,7 @@ In order to run the simulation, start by Add one as shown in the following pictu
  
 The following menu will appear, and you can select the amount of vCPU and type of RAM per vCPU to choose. Afterward, you can select the input file’s folder previously uploaded in the storage and the type of script you want to run.
 
-![](images/FIG_12_vCPU_RAM_SETTING.png) 
+![](images/FIG_12_CPU_RAM_SETTING.png) 
 
 ## Hints on vCPU and RAM selection
 
