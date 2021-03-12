@@ -31,6 +31,10 @@ Once the simulation is started, its status would move from pending to running to
 
 ![](images/FIG_13_VIEW_SIM.png)
 
+## Webinar about scalability
+
+For more info, please check out this webinar held on YouTube about scalability.
+
 <p align="center">
    <a href="https://www.youtube.com/watch?v=sMQwgKK_GYM"><img width="460" height="300" src="https://img.youtube.com/vi/sMQwgKK_GYM/0.jpg"></a>
 </p>
