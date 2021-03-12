@@ -31,7 +31,7 @@ The service is 100% billed at consumption based on the overall usage of vCPU/Hou
    <img src="https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki/images/Orders.jpg">
 </p>
 
-For more info and details check our [terms of service](https://raw.githubusercontent.com/wiki/CFD-FEA-SERVICE/CloudHPC/attachments/Terms-of-service.pdf).
+For more info and details check our [terms of service](https://cloudhpc.cloud/service-level-agreement/).
 
 
 
