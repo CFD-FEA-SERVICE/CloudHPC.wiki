@@ -4,6 +4,6 @@ Every case should have tailored settings in terms of computational capacity. The
 
 * RAM available of 1.0 GB RAM / 4GB RAM / 8GB RAM for each vCPU
 
-* 500 Gb Hard Disk in SSD [Standard for all simulations]
+* 400 Gb Hard Disk in SSD [Standard for all simulations]
 
 * Unlimited Cloud Storage Space, for a maximum of 60 days. After this, the files will be automatically deleted.
