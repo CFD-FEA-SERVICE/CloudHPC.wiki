@@ -30,3 +30,7 @@ Finally, depending on the total amount of cells, thus knowing the fraction of ce
 Once the simulation is started, its status would move from pending to running to complete. The simulation can be monitored clicking in the “View Button” as shown below.
 
 ![](images/FIG_13_VIEW_SIM.png)
+
+<p align="center">
+   <a href="https://www.youtube.com/watch?v=sMQwgKK_GYM"><img width="460" height="300" src="https://img.youtube.com/vi/sMQwgKK_GYM/0.jpg"></a>
+</p>
