@@ -15,7 +15,7 @@
 **SIMULATIONS**
 * [Simulations list](Simulations)
 * [Execute a simulation](Execute-a-Simulation)
-> * [Execute a custom script](Execute-a-custom-script)
+   * [Execute a custom script](Execute-a-custom-script)
 * [Evaluate calculation time](Evaluate-Calculation-Time)
 * [Monitor your analysis](Monitor-your-Analysis)
 * [Soft/Hard stop](Soft-and-Hard-Stop)
