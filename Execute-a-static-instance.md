@@ -15,4 +15,12 @@ The execution of a static instance works exactly like any other software. You ju
    <img width="500" src="https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki/images/StaticInstance.png">
 </p>
 
+## More info and details
+
+To get more info and details it's possible to see the following youtube video about the official release of the remote desktop where a static instance use has been described.
+
+<p align="center">
+   <a href="https://www.youtube.com/watch?v=uNq3D9jShEk"><img width="460" height="300" src="https://img.youtube.com/vi/uNq3D9jShEk/0.jpg"></a>
+</p>
+
 In order to know more about this feature, please contact our support service via chat.
