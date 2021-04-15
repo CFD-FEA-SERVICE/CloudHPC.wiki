@@ -5,7 +5,7 @@ These particular instances are designed to help the user in two different phases
 1. Debugging the set-up of a case before launching the solver. 
 1. Post-Processing the results once the simulation has been completed.
 
-It's important to mention that these instances are static, so no particular script is executed on that. For this reason, it's a user duty controlling and stopping them when his activities are completed. These instances can in fact be stopped using the usual SOFT/HARD stop functionalities.
+It's important to mention that these instances are static, so no particular script is executed on that. For this reason, **it's a user duty controlling and stopping them when his activities are completed**. These instances can in fact be stopped using the usual SOFT/HARD stop functionalities.
 
 ## Executing a static instance
 
