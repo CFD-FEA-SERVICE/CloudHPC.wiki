@@ -19,7 +19,7 @@
    * [Execute a static instance](Execute-a-static-instance)
 * [Evaluate calculation time](Evaluate-Calculation-Time)
 * [Monitor your analysis](Monitor-your-Analysis)
-   * [Connect to the simulation via SSH](Connect-to-the-simulation-via-SSH)
+   * [SSH connection](Connect-to-the-simulation-via-SSH)
 * [Soft/Hard stop](Soft-and-Hard-Stop)
 * [Restart](Restart)
 
