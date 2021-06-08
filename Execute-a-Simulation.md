@@ -48,7 +48,13 @@ When running OpenFOAM simulations the restart options are to be configured in th
 
 When using PRE instances, the user has to impose startFrom latestTime, so that in case of instance reboot, the simulation restarts from the last saved time step. Then it's possible to set the frequency of the saved results by setting the writeInterval option.
 
-## Hints on vCPU and RAM selection
+## Simulation scalability
+
+Scalability is the possibility to halve the simulation time by doubling the computing power used. The topic is rather articulated as it depends on both the hardware and the software used and it's been discussed in one of our webinars:
+
+<p align="center">
+   <a href="https://www.youtube.com/watch?v=sMQwgKK_GYM"><img width="460" height="300" src="https://img.youtube.com/vi/sMQwgKK_GYM/0.jpg"></a>
+</p>
 
 The computational capacity used is defined by the number of vCPU and the amount of RAM assigned for each vCPU. For instance, you can select 8 vCPU with 4.0 Gb of RAM for each vCPU. Hence, the total amount of RAM used for your simulation would be of 8 x 4.0 Gb = 30 Gb.
 
@@ -66,12 +72,4 @@ Once the simulation is started, its status would move from pending to running to
 
 <p align="center">
    <img width="600" src="https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki/images/FIG_13_VIEW_SIM.png">
-</p>
-
-## Webinar about scalability
-
-For more info, please check out this webinar held on YouTube about scalability.
-
-<p align="center">
-   <a href="https://www.youtube.com/watch?v=sMQwgKK_GYM"><img width="460" height="300" src="https://img.youtube.com/vi/sMQwgKK_GYM/0.jpg"></a>
 </p>
