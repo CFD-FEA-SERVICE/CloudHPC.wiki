@@ -17,6 +17,37 @@ A new page will appear. This page is divided into two different parts:
 
 * The second part requires you to insert the _folder_ where you want to operate and the [software](https://cloudhpc.cloud/#softwareavail) you want to use
 
+## PRE instance correct setup
+
+Since PRE instance my be subjected to restart at any time during the simulation, it's important the user correctly set-up the case in order to avoid losing computing power. Every software requires a peculiar set-up which is demanded to the user.
+More info on this topic can also be found on this webinar:
+
+<p align="center">
+   <a href="https://www.youtube.com/watch?v=oYfvGqfBqqI"><img width="460" height="300" src="https://img.youtube.com/vi/sMQwgKK_GYM/0.jpg"></a>
+</p>
+
+### FDS
+
+In order to save restart file with a certain frequency, FDS requires the user to set the DT_RESTART parameter under the DUMP command:
+
+`&DUMP DT_RESTART=300.0/`
+
+This tells the solver to save a restart file every 300.0 s of simulated time. If in a PRE instance a reboot occurs, the system automatically looks for restart file produced by FDS and, if present, restart the simulation from those.
+
+### OpenFOAM
+
+When running OpenFOAM simulations the restart options are to be configured in the system/controDict file. In particular the following options allow the user to get full control:
+
+`startFrom		latestTime;	//in case of restart, restart from last saved time step`
+
+`writeControl	timeStep;	//control timing of writing results`
+
+`writeInterval	100;		//writing results frequency`
+
+`purgeWrite		5;		//keeps only the 5 most recent results and cancels older`
+
+When using PRE instances, the user has to impose startFrom latestTime, so that in case of instance reboot, the simulation restarts from the last saved time step. Then it's possible to set the frequency of the saved results by setting the writeInterval option.
+
 ## Hints on vCPU and RAM selection
 
 The computational capacity used is defined by the number of vCPU and the amount of RAM assigned for each vCPU. For instance, you can select 8 vCPU with 4.0 Gb of RAM for each vCPU. Hence, the total amount of RAM used for your simulation would be of 8 x 4.0 Gb = 30 Gb.
