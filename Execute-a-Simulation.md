@@ -9,7 +9,7 @@ A new page will appear. This page is divided into two different parts:
    - RAM represents the RAM memory allocated and made available for the simulation. The selected RAM is allocated per each vCPU defined before
    - REG/PRE are the two types of machines available to run the analysis. They consist of the same machine types, but while REG are exclusively used for the analysis, PRE machines can be restarted at any time during the calculation (at least once every 24 hours, usually 2-3 times every 24 hours). After the machine reboots, the simulation restart from the last saved restart file
 
-![](images/FIG_12_CPU_RAM_SETTING.png) 
+![](images/FIG_12_CPU_RAM_SETTING.png)
 
 * The second part requires you to insert the _folder_ where you want to operate and the [software](https://cloudhpc.cloud/#softwareavail) you want to use
 
