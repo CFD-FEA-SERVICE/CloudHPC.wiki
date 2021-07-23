@@ -8,7 +8,13 @@ A new page will appear. This page is divided into two different parts:
 
 * The first part requires you to insert the information about the vCPU, RAM and instance type you want to use
    - Each virtual CPU (vCPU) is implemented as a single hardware hyper-thread except for the highcore instance where the CPU is implemented as a physical vCORE. Not all the software available can benefit of the hyper-thread architecture.
-   - RAM represents the RAM memory allocated and made available for the simulation. The selected RAM is allocated per each vCPU defined before. A peculiar case is represented by the _highcore_ which gives you access to the _multi-core instance_ without multi-thread - usefull to take full advantage for some specific software where multi-thread is not implemented.
+
+   - RAM represents the RAM memory allocated and made available for the simulation. The selected RAM is allocated per each vCPU defined before. A peculiar case is represented by the _highcore_ which gives you access to the _multi-core instance_ without multi-thread - usefull to take full advantage for some specific software where multi-thread is not implemented. The available choices are:
+        * _standard_: this selection allocates a multi-thread instance with 4GB of RAM for each vCPU selected
+        * _highmem_: this selection allocates a multi-thread instance with 8GB of RAM for each vCPU selected
+        * _highcpu_: this selection allocates a multi-thread instance with 1GB of RAM for each vCPU selected
+        * _highcore_: this selection allocates a multi-core only instance with 2GB of RAM for each vCPU (core) selected
+
    - REG/PRE are the two types of machines available to run the analysis. They consist of the same machine types, but while REG are exclusively used for the analysis, PRE machines can be restarted at any time during the calculation (at least once every 24 hours, usually 2-3 times every 24 hours). After the machine reboots, the simulation restart from the last saved restart file.
 
 <p align="center">
