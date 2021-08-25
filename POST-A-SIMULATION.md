@@ -33,6 +33,31 @@ In order to retrieve the values of vCPU/RAM/SCRIPTs available to execute a simul
 
 The latest argument is the FOLDER where we want to execute the simulation. This argument can be obtained from the [NAVIGATION IN THE STORAGE](https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki/NAVIGATION-IN-THE-STORAGE), once we have uploaded at least one folder.
 
+## REG and PRE instances
+
+For the users which have enabled the REG/PRE selection it is possible to determin which instance type they are using by adding the appropriate property _**nopre**_ in the "data" section of the json input.
+
+The possible selections are:
+
+* _"nopre": 0_ -> uses PREEMPTIMBLE instance type
+* _"nopre": 1_ -> uses REGULAR instance type
+
+In order to execute a simulation on PRE instance just type the following command:
+
+> curl -X POST https://cloud.cfdfeaservice.it/api/v{version}/simulation \
+  -H 'api-key: {api_key}' \
+  -H 'Content-Type: application/json' \
+  -H 'Accept: application/json' \
+  -d '{
+        "data": { 
+                "cpu": "{cpu}",
+                "ram": "{ram}",
+                "folder": "{folder}",
+                "script": "{script}",
+                "nopre": 0
+        } 
+}'
+
 # RUNTIME CONTROL
 
 At any time it is possible to execute some runtime commands which gives control of the process. The runtime options are:
