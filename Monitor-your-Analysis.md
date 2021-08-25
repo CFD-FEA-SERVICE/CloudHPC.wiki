@@ -1,3 +1,5 @@
+# Runtime monitor
+
 The cloud HPC system, offers you the possibility to monitor your analysis in runtime during the simulation and, at the same time, to check the usage of the hardware resources in terms of vCPU and RAM, during the analysis. In order to access the monitor you need to enter the simulation details by clicking the "View" button of the analysis you want to monitor.
 
 <p align="center">
@@ -14,13 +16,27 @@ Considering the software you are using, it's possible to monitor several results
    <img width="300" src="https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki/images/FIG_15_data_monitoring.png">
 </p>
 
+# Remote desktop
+
+For enabled accounts, it is possible to access the virtal machine where the simulation is actually performed via remote desktop. This feature is available under the "view" page of each simulation and gives you access to all hardware resources of the instance where simulation is performed. With that you can:
+
+* monitor your running process
+* check status of the hardware resources
+* run your preferred post-processing software such as ParaView, SALOME or Smokeview
+
+The remote desktop is made available for all simulations where status is RUNNING. To access it just enter the "view" page of the simulation and scroll down at the bottom of the page.
+
+<p align="center">
+   <img width="600" src="https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki/images/RemoteDesktop.jpg">
+</p>
+
+# Hardware monitor
+
 Beyond results extracted by the solver, at any time it is possible to monitor the usage of vCPU and RAM are. These graphs are important in order to understand if the computational capacity chosen for your simulation is enough or overestimated.
 
 As a general rule, you can try to always have at least 1000 Mb available in the _Free line_ (red).
 
 <p align="center">
    <img width="300" src="https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki/images/FIG_16_CPU_good.png">
-</p>
-<p align="center">
    <img width="300" src="https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki/images/FIG_17_RAM_good.png">
 </p>
