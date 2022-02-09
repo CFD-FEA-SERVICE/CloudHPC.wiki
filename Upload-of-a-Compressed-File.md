@@ -8,11 +8,15 @@ There are two different methodologies to upload a compressed file in the web-app
 
 * Compress the folder in one of the following file formats: .zip, .rar, .tar.gz. As a result, when you open your compressed folder there should be another folder in which are collected the input files.
 
-![](images/FIG_03_COMPRESSED.png)
+<p align="center">
+   <img width="600" src="https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki/images/FIG_03_COMPRESSED.png">
+</p>
  
 * Upload the compressed folder. In this case, it is necessary to upload the compressed file without inserting it in a folder in the Web-app. This is possible if you upload the file without inserting a name in the Drimane menu option.
 
-![](images/FIG_04_UPLOADCOMPRESSED.png)
+<p align="center">
+   <img width="600" src="https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki/images/FIG_04_UPLOADCOMPRESSED.png">
+</p>
  
 When the simulation is started, the file will be extracted, and the web-app automatically creates a folder for the results in the STORAGE.
 
@@ -20,14 +24,20 @@ When the simulation is started, the file will be extracted, and the web-app auto
 
 * Compress in local the files by themselves.
 
-![](images/FIG_05compressd2.png)
+<p align="center">
+   <img width="600" src="https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki/images/FIG_05compressd2.png">
+</p>
  
 * Upload the compressed file in the STORAGE list, inserting it in a folder directly created in the web-app. In order to create a folder in the Storage, add the name of the wanted folder in the Dirname menu.
 
-![](images/FIG_06_UPLOAD_compressed_2.png)
+<p align="center">
+   <img width="600" src="https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki/images/FIG_06_UPLOAD_compressed_2.png">
+</p>
 
 ## Correct storage with compressed files
 
 If the compressed files are uploaded correctly for method 1 and 2, the uploaded files should appear in your STORAGE list as shown below.
 
-![](images/FIG_07compressd2e1.png)
+<p align="center">
+   <img width="600" src="https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki/images/FIG_07compressd2e1.png">
+</p>
