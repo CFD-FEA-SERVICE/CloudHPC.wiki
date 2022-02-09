@@ -16,6 +16,17 @@ Considering the software you are using, it's possible to monitor several results
    <img width="300" src="https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki/images/FIG_15_data_monitoring.png">
 </p>
 
+# Runtime logs
+
+Every simulation software produces a log file which is displayed directly at runtime in the proper section of the web app. It is possible for you to check these logs in two ways:
+
+1. Through the **Output** section where you can see a brief summary of the simulation status
+1. In the Logs section where every log file produced is reported and made accessible. The access remains also when the simulation is terminated as a reference 
+
+<p align="center">
+   <img width="600" src="https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki/images/LogFiles.jpg">
+</p>
+
 # Remote desktop
 
 For enabled accounts, it is possible to access the virtal machine where the simulation is actually performed via remote desktop. This feature is available under the "view" page of each simulation and gives you access to all hardware resources of the instance where simulation is performed. With that you can:
