@@ -26,6 +26,7 @@
 
 **DASHBOARD**
 * [Monitor monthly usage](Monitor-Monthly-Usage)
+* [APIKEY](Integration-with-third-part-software---APIKEY)
 
 **ERRORS**
 * [RAM low](RAM-low)
