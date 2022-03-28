@@ -9,13 +9,8 @@ The offered service is restricted to only run the simulations, in order to:
 
 ## For advanced users
 
-_cloudHPCexec_ is a script which allows you to execute simulation directly from your Linux Terminal. To install it just follow the procedure here written:
+_cloudHPCexec_ is a script which allows you to execute simulation directly from your Linux Terminal. To install it just download the package made available for your operative system and follow the procedure reported [here](https://github.com/CFD-FEA-SERVICE/CloudHPC/releases). 
 
-     wget https://raw.githubusercontent.com/CFD-FEA-SERVICE/CloudHPC/master/exampleAPI/cloudHPCexec
-     chmod ugo+x cloudHPCexec
-     sudo rm /usr/local/bin/cloudHPCexec
-     sudo mv cloudHPCexec /usr/local/bin
-
-To get help:
+To get help once the package has been installed:
 
     cloudHPCexec -help
