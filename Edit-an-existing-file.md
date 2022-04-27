@@ -11,7 +11,7 @@ Once the file opens you can edit:
 1. Content to modify the file content [available only for certain file formats only]
 
 <p align="center">
-   <img width="600" src="https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki/images/EditFile1.jpg">
+   <img width="600" src="https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki/images/EditFile2.jpg">
 </p>
 
 Click "Save" to save the updates.
