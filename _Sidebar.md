@@ -47,7 +47,10 @@
 # REST API
 
 * [INTRODUCTION](API-INTRODUCTION)
-* [Former version: API v1](API-v1)
+* [API v2](API-v2)
+
+** OLD API VERSION**
+* [API v1](API-v1)
 
 **EXAMPLE**
 
