@@ -27,3 +27,11 @@ After that, some of the API might require you to enter a json file (for example 
 </p>
 
 Once you are happy with the settings, you can test the API clicking on "EXECUTE". Under the "Response" section you can see the response code and body of the API call you have just made.
+
+## SUGGESTED WORKFLOWS
+
+### UPLOAD A FILE
+
+### POST A NEW SIMULATION
+
+### DOWNLOAD RESULTS
