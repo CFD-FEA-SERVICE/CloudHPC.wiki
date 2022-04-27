@@ -17,13 +17,13 @@ So, an example call becomes:
 It is possible to test the use of each API directly on the Swagger. To do so you need to click on the "Try it out" button to enter the test mode of the API as shown on the following image:
 
 <p align="center">
-   <img src="https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki/images/APISwagger-1.jpg">
+   <img width="600" src="https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki/images/APISwagger-1.jpg">
 </p>
 
 After that, some of the API might require you to enter a json file (for example the ADD a new simulation one). In such a case it is possible to edit this json using the assigned editor as in the following image.
 
 <p align="center">
-   <img src="https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki/images/APISwagger-2.jpg">
+   <img width="600" src="https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki/images/APISwagger-2.jpg">
 </p>
 
 Once you are happy with the settings, you can test the API clicking on "EXECUTE". Under the "Response" section you can see the response code and body of the API call you have just made.
