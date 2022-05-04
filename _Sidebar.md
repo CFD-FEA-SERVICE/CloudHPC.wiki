@@ -18,6 +18,7 @@
 * [Execute a simulation](Execute-a-Simulation)
    * [Execute a custom script](Execute-a-custom-script)
    * [Execute a static instance](Execute-a-static-instance)
+   * [Simulation scalability](Simulation-Scalability)
 * [Evaluate calculation time](Evaluate-Calculation-Time)
 * [Monitor your analysis](Monitor-your-Analysis)
    * [SSH connection](Connect-to-the-simulation-via-SSH)
