@@ -46,7 +46,7 @@ In case your &MESH are smaller than 15.000/20.000 cells or cells are not equally
 Since each group assigned is executed by one single core, it is possible to assign now at least 15.000/20.000 cells to each group and improve the cell distributions among the groups as showed in the following image.
 
 <p align="center">
-   <img width="600" src="https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki/images/MPIprocessAssign.jpg">
+   <img width="800" src="https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki/images/MPIprocessAssign.jpg">
 </p>
 
 Once the groups have been assigned with MPI_PROCESS the user can now move forward by following these instructions:
