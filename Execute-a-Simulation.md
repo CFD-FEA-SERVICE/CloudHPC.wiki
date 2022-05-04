@@ -56,26 +56,46 @@ When using PRE instances, the user has to impose startFrom latestTime, so that i
 
 ## Simulation scalability
 
-Scalability is the possibility to halve the simulation time by doubling the computing power used. The topic is rather articulated as it depends on both the hardware and the software used and it's been discussed in one of our webinars:
+In order to achieve a good scalability it is important for you to know exactly the possibilities made available by the cloudHPC platform. There are in fact two different types of parallelizations:
+
+* MPI - Multicore approach
+* Hyper-thread
+
+The difference in these two approaches are discussed in [this post](https://cloudhpc.cloud/2022/03/18/multicore-vs-multithread-a-little-guide/). Depending on the RAM selection for each instance, you are at the same time selecting which of the two parallelization methods are activated for your simulation. The following table gives you an overview of the possibilities available.
+
+<p align="center">
+   <img width="460" src="InstancesParallelization.jpg">
+</p>
+
+### FDS scalability
+
+FDS has the possibility to use both scalability methods. A good scalability requires the user to properly set-up the input .fds file, and in particular the mesh definitions. The following procedure can help users in achieving a good scalability:
+
+* In order to reach a good scalability, **you must have** multiple &MESH lines in your FDS file - so in case you have to split your big mesh into smaller ones
+
+* Calculate the number of cells for each &MESH line of your FDS input file. I.E.: `&MESH ID='mesh1', IJK=24,38,14, XB=... /` Number of cells -> 24 * 38 * 14 = 12.768 cells
+
+* Make sure each &MESH has at least 15.000/20.000 cells. In case this condition is not verified, use the MPI_PROCESS to assign two or more meshes to a signle core
+
+* Make sure that all the &MESH have a similar number of cells - cells are equally distributed among all the meshes. In case this condition is not verified, use the MPI_PROCESS to improve the load balancing
+
+* If all above conditions are satisfied, select vCPU according to the following rules:
+  - vCPU = Number of &MESH * 2 for instances _highcpu_, _standard_ or _highmem_
+  - vCPU = Numer of &MESH for instances _highcore_
+
+#### MPI_PROCESS parameter
+
+
+
+#### Webinar
+
+In order to know more about FDS parallelization, you can check the official webinar we held by clicking on the following image.
 
 <p align="center">
    <a href="https://www.youtube.com/watch?v=sMQwgKK_GYM"><img width="460" height="300" src="https://img.youtube.com/vi/sMQwgKK_GYM/0.jpg"></a>
 </p>
 
-The computational capacity used is defined by the number of vCPU and the amount of RAM assigned for each vCPU. For instance, you can select 8 vCPU with 4.0 Gb of RAM for each vCPU. Hence, the total amount of RAM used for your simulation would be of 8 x 4.0 Gb = 30 Gb.
+### OpenFOAM scalability
 
-You should select these settings depending on the size of your simulation. Usually, this can be related to the mesh size, hence, to the amount and dimensions of the cells. If the number of cells is high and their size is very small, there will be more calculations, obtaining detailed results. More your model requires detailed calculations, more time is required to complete the simulation.
+As far as the scalability is concerned, OpenFOAM only uses a multiCore approach. This makes the _highcore_ instances the most suitable when running these analysis on cloudHPC. The system automatically adapt your _decomposeParDict_ file to match the required number of vCPU you made available to the analysis. As far as this updates works correctly, just follow the [hints](https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki/OpenFOAM-incorrect-settings#decomposepardict) on the decomposeParDict file.
 
-Furthermore, the number of vCPU can be selected in order to optimize the time of simulation. Every vCPU will take charge of a certain amount of calculations. If every vCPU has a similar number of calculations, then all of them will work simultaneously, avoiding to lose time. Hence, if the job is not distributed equally, then a few vCPU would work more while others stop before. This optimization process could be done automatically by your software or it must be implemented by you, as for Fire Dynamic Simulator models. For FDS, it is suggested to follow the instructions given by NIST in the _Scalability Guide_, which is explained here in Chapter TUTORIAL FDS.
-
-As hints you can imagine that it is best to have less than 50’000 to 100’000 cells for vCPU. More cells you assign to each vCPU, more calculations it needs to pursue, and more time would require to complete the simulation. Also, more cells you assign to each vCPU more RAM each vCPU would need. Consequently, more vCPU are selected, less time would take to complete your simulation, because fewer cells for vCPU would be assigned.
-
-At the beginning, it is suggested to carefully monitor the simulations. The data given while the simulation is running, allows you to evaluate how much time is requested to complete the analysis, depending on the computational capacity assigned. Furthermore, it is also possible to monitor the vCPU and RAM usage to see if your selection was overestimated or not enough. These two pieces of information allow you to properly tailor the computational capacity to your model.
-
-Finally, depending on the total amount of cells, thus knowing the fraction of cells for each vCPU, you can imagine the needed power and memory to select and then monitor the efficiency of your choice by checking the time to complete the simulation and the actual usage of vCPU and RAM.
-
-Once the simulation is started, its status would move from pending to running to complete. The simulation can be monitored clicking in the “View Button” as shown below.
-
-<p align="center">
-   <img width="600" src="https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki/images/FIG_13_VIEW_SIM.png">
-</p>
