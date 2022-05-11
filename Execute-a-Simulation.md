@@ -36,7 +36,7 @@ More info on this topic can also be found on this webinar:
 
 In order to save restart file with a certain frequency, FDS requires the user to set the DT_RESTART parameter under the DUMP command:
 
-`&DUMP DT_RESTART=300.0/`
+    &DUMP DT_RESTART=300.0/
 
 This tells the solver to save a restart file every 300.0 s of simulated time. If in a PRE instance a reboot occurs, the system automatically looks for restart file produced by FDS and, if present, restart the simulation from those.
 
@@ -44,12 +44,9 @@ This tells the solver to save a restart file every 300.0 s of simulated time. If
 
 When running OpenFOAM simulations the restart options are to be configured in the system/controDict file. In particular the following options allow the user to get full control:
 
-`startFrom		latestTime;	//in case of restart, restart from last saved time step`
-
-`writeControl	timeStep;	//control timing of writing results`
-
-`writeInterval	100;		//writing results frequency`
-
-`purgeWrite		5;		//keeps only the 5 most recent results and cancels older`
+    startFrom		latestTime;	//in case of restart, restart from last saved time step
+    writeControl 	        timeStep;	//control timing of writing results
+    writeInterval	        100;		//writing results frequency
+    purgeWrite		5;		//keeps only the 5 most recent results and cancels older
 
 When using PRE instances, the user has to impose startFrom latestTime, so that in case of instance reboot, the simulation restarts from the last saved time step. Then it's possible to set the frequency of the saved results by setting the writeInterval option.
