@@ -6,9 +6,9 @@ If the folder is too large in dimensions, it is not allowed to download it all. 
 
 * FDS.tar.gz
 
-* OPENFOAM-mesh.tar.gz
-
 * OPENFOAM-solution.tar.gz
+* OPENFOAM-constant.tar.gz
+* OPENFOAM-system.tar.gz
 
 * SATURNE-solution.tar.gz
 

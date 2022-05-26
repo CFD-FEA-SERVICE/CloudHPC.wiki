@@ -1,5 +1,3 @@
-[Release notes](Release-notes)
-
 # USER GUIDE
 * [Intro](https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki)
 * [Work-flow](WorkFlow)

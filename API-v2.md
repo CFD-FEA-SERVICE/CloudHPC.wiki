@@ -6,11 +6,11 @@ Full documentation for API v2 can be found directly in the [web App](https://clo
 
 You APIKEY can be found under the [profile page](Integration-with-third-part-software---APIKEY). APIKEY has to be passed to EVERY api call as a header argument. The correct way to do that is:
 
-`-H 'X-API-key: $apikey'`
+    -H 'X-API-key: $apikey'
 
 So, an example call becomes:
 
-`curl -X GET https://cloud.cfdfeaservice.it/api/v2/simulation/view-cpu -H 'accept: application/json' -H 'X-API-key: $apikey'`
+    curl -X GET https://cloud.cfdfeaservice.it/api/v2/simulation/view-cpu -H 'accept: application/json' -H 'X-API-key: $apikey'
 
 ## USING THE SWAGGER
 
@@ -36,36 +36,36 @@ Here below the sequence of API call recommended for specific operations. The int
 
 The upload mechanism is a two step execution. The first step consist of an API call which returns the UPLOAD_URL where we are going to upload the file:
 
-`POST /storage/upload-url Get upload URL`
+    POST /storage/upload-url Get upload URL
 
 The second step is the actual upload of a FILE. This can be made via a PUT with the following settings:
 
-`curl -X PUT -H 'Content-Type: application/octet-stream' -T FILE_NAME UPLOAD_URL`
+    curl -X PUT -H 'Content-Type: application/octet-stream' -T FILE_NAME UPLOAD_URL
 
 ### POST A NEW SIMULATION
 
 The main purpose of the cloudHPC is obviously starting new simulations. To do that you can use the following API:
 
-`POST /simulation/add  -> Add one`
+    POST /simulation/add  -> Add one
 
 To controll the simulation it is possible to send a STOP signal. This signal can be of two types: 
-* { "signal": "SIGINT" } for hard stop
-* { "signal": "SIGTSTP" } for soft stop
+* `{ "signal": "SIGINT" }` for hard stop
+* `{ "signal": "SIGTSTP" }` for soft stop
 
 Once the signal has been generated it has to be passed to the simulation using the following API call:
 
-`PUT /simulation/stop/{id} -> Stop one by id`
+    PUT /simulation/stop/{id} -> Stop one by id
 
 ### DOWNLOAD RESULTS
 
 Downloading the FILES from the storage is made via a single API call:
 
-`GET /storage/download/{id} -> Download one by id`
+    GET /storage/download/{id} -> Download one by id
 
 This API requires you to enter the id of the file you need to download. To retrieve it you can search the storage by using the file name and path with the following API call:
 
-`POST /storage/view-by-path -> Get one`
+    POST /storage/view-by-path -> Get one
 
 The download API returns an URL where the file can be saved, this can be used with a simple wget to actually download the file:
 
-`wget DOWNLOAD_URL`
+    wget DOWNLOAD_URL
