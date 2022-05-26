@@ -1,6 +1,8 @@
 After the simulation is completed, the results are saved in the same folder of your input file in the STORAGE list. Results are created and uploaded in the STORAGE folder approximately every 2 hours.
 
-![](images/FIG_08_carico_2.png)
+<p align="center">
+   <img width="600" src="https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki/images/FIG_08_carico_2.png">
+</p>
  
 If the folder is too large in dimensions, it is not allowed to download it all. While to download the results, you should open the folder in the storage and download the single results’ file, which would be the following for each software:
 
@@ -12,7 +14,9 @@ If the folder is too large in dimensions, it is not allowed to download it all. 
 
 * SATURNE-solution.tar.gz
 
-![](images/FIG_09_dwonload_results.png)
+<p align="center">
+   <img width="600" src="https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki/images/FIG_09_dwonload_results.png">
+</p>
 
 ## Handle tar.gz files on Windows
 
