@@ -40,6 +40,8 @@ In order to save restart file with a certain frequency, FDS requires the user to
 
 This tells the solver to save a restart file every 300.0 s of simulated time. If in a PRE instance a reboot occurs, the system automatically looks for restart file produced by FDS and, if present, restart the simulation from those.
 
+**_Our team is in contact with the NIST - FDS developer. We strongly recommed to use the most recent installed FDS versions to make sure your simulation won't encounter issues or bugs which may alter or affect the results of your simulations._**
+
 ### OpenFOAM
 
 When running OpenFOAM simulations the restart options are to be configured in the system/controDict file. In particular the following options allow the user to get full control:
