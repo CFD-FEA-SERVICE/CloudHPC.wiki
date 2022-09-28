@@ -57,6 +57,14 @@ Once the groups have been assigned with MPI_PROCESS the user can now move forwar
   - vCPU = Two times the MPI_PROCESS groups number for instances _highcpu_, _standard_ or _highmem_
   - vCPU = Numer of MPI_PROCESS groups for instances _highcore_
 
+### Load distribution feedback
+
+The computational load assigned to each process is proportional to the total number of cells every process needs to computing during the calculation. For this reason, at the beginning of your analysis a process load bar graph is generated to provide you info about load distribution. Each bar represent the cells to be computed by each single process of the analysis. An ideal case requires a similar number of cells among all processes and, if this condition is not satisfied, it is recommendable to use the MPI_PROCESS parameter to redistribute cells.
+
+<p align="center">
+   <img width="800" src="https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki/images/ProcessorsLoad.png">
+</p>
+
 ### Webinar
 
 In order to know more about FDS parallelization, you can check the official webinar we held by clicking on the following image.
