@@ -5,7 +5,7 @@
 
 **STORAGE**
 * [Storage list](STORAGE)
-* [Upload of a file](Upload-of-a-single-file)
+* [Upload of a file](Upload-of-a-file)
    * [Upload of a folder](Upload-of-a-Compressed-File)
 * [Edit a file](Edit-an-existing-file)
 * [Download results](Download-Results)
