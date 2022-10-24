@@ -1,4 +1,4 @@
-Currently the platform does not allow to upload a whole folder, in particular when subfolders are present. To actually achieve this we recommend to use compressed files in one of the many formats accepted: _rar_, _zip_, _tar.gz_, _7z_, _xy_.
+Currently the platform does not allow to upload a whole folder, in particular when subfolders are present. To actually achieve this we recommend to use compressed files in one of the many formats accepted: _rar_, _zip_, _tar.gz_, _7z_, _xy_. More file format are implemented and in case you can make a request to the support to add a specific one.
 
 Compressed files, regardless of their format, need to be compliant with one of the two methodologies accepted, which differs on the definition of case folder directory. Make sure you follow one of the two methods.
 
