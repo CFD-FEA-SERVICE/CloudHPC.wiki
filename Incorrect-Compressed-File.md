@@ -1,5 +1,9 @@
 If the input file was compressed or uploaded incorrectly, the following error will appear in the outputs of the simulation.
-  
+
+<p align="center">
+   <img width="600" src="https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki/images/FolderError.png">
+</p>
+
 To upload correctly a compressed file, two are the things you should pay attention to:
 
 * Compress the file correctly
