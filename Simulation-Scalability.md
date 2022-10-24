@@ -85,3 +85,15 @@ In order to know more about FDS parallelization, you can check the official webi
 
 As far as the scalability is concerned, OpenFOAM only uses a multiCore approach. This makes the _highcore_ instances the most suitable when running these analysis on cloudHPC. The system automatically adapt your _decomposeParDict_ file to match the required number of vCPU you made available to the analysis. As far as this updates works correctly, just follow the [hints](https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki/OpenFOAM-incorrect-settings#decomposepardict) on the decomposeParDict file.
 
+# Code Aster scalability
+
+Code Aster can take advantage of both OpenMPI and OpenMP at the same time. The versions currently compiled under the cloudHPC platform do not always implement both methodologies. Having a look at them this is the situation:
+
+* 13.4 - Compiled with OpenMP only
+* 13.6 - Compiled with OpenMP only
+* 14.4 - Compiled with OpenMP only
+* 14.6 - Compiled with OpenMPI/OpenMP
+
+When using an OpenMP only version the ".comm" file coming from the AsterStudy is usually adeguate to use the hardware resources you are selecting. For OpenMPI/OpenMP versions instead you have to adapt the ".comm" file following [our template](https://github.com/CFD-FEA-SERVICE/CloudHPC/blob/master/template/code-aster/input.comm).
+
+The system authomatically adapt the ".export" file - no need to modify that.
