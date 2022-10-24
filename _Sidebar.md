@@ -6,7 +6,7 @@
 **STORAGE**
 * [Storage list](STORAGE)
 * [Upload of a file](Upload-of-a-file)
-   * [Upload of a folder](Upload-of-a-Compressed-File)
+   * [Upload of a folder](Upload-of-a-folder)
 * [Edit a file](Edit-an-existing-file)
 * [Download results](Download-Results)
 * [Delete old files](Delete-Old-Files)
