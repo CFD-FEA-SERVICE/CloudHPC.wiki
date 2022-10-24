@@ -15,7 +15,7 @@ It is importat to highlight that for _highcpu_, _standard_ and _highmem_ instanc
 
 FDS has the possibility to use both scalability methods. A good scalability requires the user to properly set-up the input .fds file, and in particular the mesh definitions. The following procedure can help users in achieving a good scalability:
 
-* In order to reach a good scalability, **you must have** multiple &MESH lines in your FDS file - so in case you have to split your big mesh into smaller ones
+* In order to reach a good scalability, **you must have** multiple &MESH lines in your FDS file - so in case you have to [split your big meshes](https://cloudhpc.cloud/2022/09/15/split-fds-mesh-using-blenderfds/) into smaller ones
 
 * Calculate the number of cells for each &MESH line of your FDS input file. I.E.: `&MESH ID='mesh1', IJK=24,38,14, XB=... /` Number of cells -> 24 * 38 * 14 = 12.768 cells
 
@@ -64,6 +64,14 @@ The computational load assigned to each process is proportional to the total num
 <p align="center">
    <img width="800" src="https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki/images/ProcessorsLoad.png">
 </p>
+
+The above situation represents an ideal case: all processors are assigned a similar number of cells and consequently are expected to have a similar work-load to complete. A situation like the one sketched below shows an imbalance in the workload among processors: the processor 0 is assigned almost 200.000 cells while all the other processors are assigned at most 60.000 cells. To improve this situation you can follow instructions [given earlier](https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki/Simulation-Scalability/#mpi_process-parameter) to redistribute cells among processors.
+
+<p align="center">
+   <img width="400" src="https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki/images/MeshLoadDistributionToImprove.png">
+</p>
+
+In the above method is not sufficient to distribute cells equally among processors, you can split [bigger meshes](https://cloudhpc.cloud/2022/09/15/split-fds-mesh-using-blenderfds/) and attempt again a distribution.
 
 ### Webinar
 
