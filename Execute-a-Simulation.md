@@ -15,7 +15,13 @@ A new page will appear. This page is divided into two different parts:
         * _highcpu_: this selection allocates a multi-thread instance with 1GB of RAM for each vCPU selected
         * _highcore_: this selection allocates a multi-core only instance with 2GB of RAM for each vCPU (core) selected
 
-   - REG/PRE are the two types of machines available to run the analysis. They consist of the same machine types, but while REG are exclusively used for the analysis, PRE machines can be restarted at any time during the calculation (at least once every 24 hours, usually 2-3 times every 24 hours). After the machine reboots, the simulation restart from the last saved restart file.
+   - REG/PRE are the two types of machines available to run the analysis. They consist of the same machine types, but while REG are exclusively used for the analysis, PRE machines can be restarted at any time during the calculation. After the machine reboots, the simulation restart from the last saved restart file. The PRE machine restart probability is generally affected by:
+
+1. The number of simulations launched: about 30% of simulations are affected by at least one restart
+1. The total time spent with PRE machines on the platform: usually a restart occurs every 10 or more hours of use of this type of machines
+1. The solver and the number of vCPU allocated to each PRE machine can slightly slightly modify the above frequencies and probabilities
+
+The above info are indicative and different users can experience different behaviours.
 
 <p align="center">
    <img width="600" src="https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki/images/FIG_12_CPU_RAM_SETTING.png">
