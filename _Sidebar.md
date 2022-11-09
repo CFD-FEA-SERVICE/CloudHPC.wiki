@@ -31,6 +31,7 @@
 * [RAM low](RAM-low)
 * [Incorrect compressed file](Incorrect-Compressed-File)
 * [OpenFOAM settings](OpenFOAM-incorrect-settings)
+* [Code_aster settings](CodeAster-incorrect-settings)
 
 **BILLING**
 * [Account details](Set-up-your-billing-account)
