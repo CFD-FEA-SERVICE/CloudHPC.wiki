@@ -4,7 +4,7 @@ The cloudHPC pricing is intended to be as simple as possible to users. The basic
 
 The whole system is post-paid: every month you can run your analysis. At the end of the month you are going to receive an email which summarizes the total vCPU Hours used and, after 3 to 7 days, the transaction is made on the selected [payment method](https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki/Set-up-your-billing-account).
 
-# Monitor montly use
+# Monitor monthly use
 
 The DASHBOARD menu allows you to monitor the monthly vCPU hour usage completed. The hours of simulations consumed are collected for different types of RAM used multiplied for the number of vCPU used.  The data are collected for months and years.
 
