@@ -19,7 +19,7 @@ A new page will appear. This page is divided into two different parts:
 
 1. The number of simulations launched: about 30% of simulations are affected by at least one restart
 1. The total time spent with PRE machines on the platform: usually a restart occurs every 10 or more hours of use of this type of machines
-1. The solver and the number of vCPU allocated to each PRE machine can slightly slightly modify the above frequencies and probabilities
+1. The solver and the number of vCPU allocated to each PRE machine can modify the above frequencies and probabilities
 
 The above info are indicative and different users can experience different behaviours.
 
@@ -27,7 +27,22 @@ The above info are indicative and different users can experience different behav
    <img width="600" src="https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki/images/FIG_12_CPU_RAM_SETTING.png">
 </p>
 
-* The second part requires you to insert the _folder_ where you want to operate and the [software](https://cloudhpc.cloud/#softwareavail) you want to use
+* The second part requires you to insert the _folder_ where you want to operate and the [software](https://cloudhpc.cloud/#softwareavail) you want to use. In particular you have:
+   - Folder represents a list of folders available in the storage among which you have to pick the one where you want to operate
+   - Mesh is a list of folders available in the storage. It is an optional argument that can help users with specific software as explained below:
+      * _OpenFOAM_: copy of the polyMesh and triSurface folder from the Mesh storage folder into the Folder selected where the solver is going to operate.
+   - Script is a list of available solvers you can run on the Folder you selected
+
+The commands can be classified into two types: the first classification regards the mandatory/non mandatory commands, the second regards the advanced parameters and the basic ones. Some parameters may not appear in your account because they must be enabled by administrator. For these parameters Default values are going to be used authomatically by the cloudHPC platform. You can ask our administrator to enable you the advanced parameters by emailing us at [info@cfdfeaservice.it](mailto:info@cfdfeaservice.it).
+
+| Command | Mandatory | Advanced | Default |
+|---------|-----------|----------|---------|
+| vCPU    |     ✅     |          | -       |
+| RAM     |     ✅     |          | -       |
+| REG     |     ❌     |     ✅    | REG     |
+| Folder  |     ✅     |          | -       |
+| Mesh    |     ❌     |     ✅    | -       |
+| Script  |     ✅     |          | -       |
 
 ## PRE instance correct setup
 
