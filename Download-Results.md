@@ -1,10 +1,20 @@
-After the simulation is completed, the results are saved in the same folder of your input file in the STORAGE list. Results are created and uploaded in the STORAGE folder approximately every 2 hours.
+The CloudHPC makes the results of your simulations available through the STORAGE. Inside of it, you can find the folder chosen when running a simulation and, inside of this folder, the results of the analysis. Results are created and uploaded in the STORAGE folder on these conditions:
+
+1. At the end of every simulation RUN (regardless of the final simulation status)
+1. Every 10 hours of simulation RUN
+1. When user clicks the "SYNC" button as showed in the following image.
 
 <p align="center">
-   <img width="600" src="https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki/images/FIG_08_carico_2.png">
+   <img width="400" src="https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki/images/SYNC.png">
+</p>
+
+By pressing SYNC on the simulation LOG you can find a specific log line saying partial result is being generated and uploaded onto the storage.
+
+<p align="center">
+   <img width="400" src="https://github.com/CFD-FEA-SERVICE/CloudHPC/wiki/images/FIG_08_carico_2.png">
 </p>
  
-If the folder is too large in dimensions, it is not allowed to download it all. While to download the results, you should open the folder in the storage and download the single results’ file, which would be the following for each software:
+In order to download the results, you should open the folder in the storage and download the single results’ file, which is the following for each software:
 
 * FDS.tar.gz
 
