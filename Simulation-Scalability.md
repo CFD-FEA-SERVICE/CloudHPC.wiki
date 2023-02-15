@@ -87,12 +87,10 @@ As far as the scalability is concerned, OpenFOAM only uses a multiCore approach.
 
 # Code Aster scalability
 
-Code Aster can take advantage of both OpenMPI and OpenMP at the same time. The versions currently compiled under the cloudHPC platform do not always implement both methodologies. Having a look at them this is the situation:
+Code Aster can take advantage of both OpenMPI and OpenMP at the same time. The versions currently compiled under the cloudHPC platform do not always implement both methodologies. You can execute simultaneously OpenMPI/OpenMP on versions marked with suffix "_mpi" such as:
 
-* 13.4 - Compiled with OpenMP only
-* 13.6 - Compiled with OpenMP only
-* 14.4 - Compiled with OpenMP only
 * 14.6 - Compiled with OpenMPI/OpenMP
+* 15.4 - Compiled with OpenMPI/OpenMP
 
 When using an OpenMP only version the ".comm" file coming from the AsterStudy is usually adeguate to use the hardware resources you are selecting. For OpenMPI/OpenMP versions instead you have to adapt the ".comm" file following [our template](https://github.com/CFD-FEA-SERVICE/CloudHPC/blob/master/template/code-aster/input.comm).
 
